@@ -27,6 +27,7 @@
 ## Work on code
 
 - [Changes](changes.md): Review what an agent changed in a checkout or worktree, edit the files in place, revert a file, and compare against prod or the last commit.
+- [Fix conflicts](fix-conflicts.md): Resolve merge, rebase, cherry-pick, revert and stash conflicts in the Changes view, block by block or a whole file at a time, or hand them to an agent.
 - [Files](files.md): Browse every file in a checkout, find one by name, and create, rename or delete files and folders without leaving Signalbox.
 - [Run and worktree setup](run-and-worktree-setup.md): Make new worktrees ready to use (.env, dependencies, setup commands), and run each checkout's dev servers on its own ports, or on a phone or emulator.
 - [Open in editor](open-in-editor.md): Choose the editor Signalbox opens files in: VS Code, Cursor, Zed, Android Studio, any JetBrains IDE, Xcode on a Mac, or your own command.

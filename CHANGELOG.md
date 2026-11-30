@@ -2,6 +2,15 @@
 
 Every Signalbox release, newest first. Also on [the website](https://signalbox.accessa.co.ke/changelog/). Installed copies update themselves.
 
+## 0.2.5 (2026-11-30)
+
+- Fix merge and rebase conflicts in the Changes view. A banner shows the merge or rebase in progress, with Continue and Abort.
+- Files in conflict are listed first. Resolve each block with mine, theirs or both, or edit it by hand, then mark the file resolved.
+- Take mine or Take theirs for a whole file. During a rebase, mine always means your branch's work.
+- Fix with Claude opens a session that resolves the conflicts and leaves Continue to you.
+
+Downloads: [macOS .dmg](https://signalbox.accessa.co.ke/updates/0.2.5/Signalbox_0.2.5_universal.dmg) · [Linux AppImage](https://signalbox.accessa.co.ke/updates/0.2.5/Signalbox_0.2.5_amd64.AppImage) · [Linux .deb](https://signalbox.accessa.co.ke/updates/0.2.5/Signalbox_0.2.5_amd64.deb)
+
 ## 0.2.4 (2026-11-24)
 
 - New Database tab: open a project's local database from the checkout menu or the command palette. It connects using the project's .env, or settings you choose.

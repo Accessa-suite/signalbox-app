@@ -2,7 +2,7 @@
 
 > Review what an agent changed in a checkout or worktree, edit the files in place, revert a file, and compare against prod or the last commit.
 
-Section: Work on code · Updated: 2026-11-23
+Section: Work on code · Updated: 2026-11-30
 
 The Changes view shows the diff of one checkout or worktree, file by file. You can read what an agent did, fix things by hand in the same editor, and throw away a file's changes.
 
@@ -64,12 +64,17 @@ This throws away the file's uncommitted changes. A new file is deleted. **Revert
 
 The button with your editor's name, such as **VS Code**, opens the file in that editor at the line your cursor is on. See [Open in editor](open-in-editor.md) to choose the editor.
 
+## Conflicts
+
+When a merge, rebase, cherry-pick, revert or stash stops on conflicts, a banner shows what git was doing and the conflicted files are pinned at the top of the list in red. See [Fix conflicts](fix-conflicts.md).
+
 ## Browse all files
 
 Click **Files** above the list to switch from the changed files to every file in the checkout. See [Files](files.md).
 
 ## Related
 
+- [Fix conflicts](fix-conflicts.md)
 - [Files](files.md)
 - [Open in editor](open-in-editor.md)
 - [Branches and worktrees](branches-and-worktrees.md)

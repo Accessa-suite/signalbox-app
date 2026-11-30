@@ -2,7 +2,7 @@
 
 > Create and link a ticket's branches, work in git worktrees, move a branch into a worktree and promote it back, and set the branch name pattern.
 
-Section: Tickets & branches · Updated: 2026-11-24
+Section: Tickets & branches · Updated: 2026-11-30
 
 A ticket's branches are how Signalbox knows where its work is. A branch can live in a repo's main checkout or in its own git worktree. This page covers creating, linking and moving branches, and naming them.
 
@@ -64,7 +64,7 @@ Signalbox then:
 4. puts the changes back in the worktree;
 5. restarts any session that was running in the checkout, now in the worktree.
 
-If the changes don't apply cleanly in the worktree, they stay in `git stash`, and the session that was running there (or a new one on the ticket) is asked to resolve it.
+If the changes don't apply cleanly in the worktree, they stay in `git stash`, and the session that was running there (or a new one on the ticket) is asked to resolve it. You can also resolve it yourself in the Changes view; see [Fix conflicts](fix-conflicts.md).
 
 ## Promote to main
 
