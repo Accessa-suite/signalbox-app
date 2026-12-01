@@ -2,6 +2,14 @@
 
 Every Signalbox release, newest first. Also on [the website](https://signalbox.accessa.co.ke/changelog/). Installed copies update themselves.
 
+## 0.2.6 (2026-12-01)
+
+- The QA note, summary and PR description can now be written by the ticket's own session, which knows why things changed. A copy of the session does the writing, so your session isn't changed. Works with Claude Code and Codex.
+- Choose This ticket's session or Fresh session under Written by. Your choice is remembered, and Create PR uses it too.
+- If writing from the session fails, one click tries again with a fresh session.
+
+Downloads: [macOS .dmg](https://signalbox.accessa.co.ke/updates/0.2.6/Signalbox_0.2.6_universal.dmg) · [Linux AppImage](https://signalbox.accessa.co.ke/updates/0.2.6/Signalbox_0.2.6_amd64.AppImage) · [Linux .deb](https://signalbox.accessa.co.ke/updates/0.2.6/Signalbox_0.2.6_amd64.deb)
+
 ## 0.2.5 (2026-11-30)
 
 - Fix merge and rebase conflicts in the Changes view. A banner shows the merge or rebase in progress, with Continue and Abort.

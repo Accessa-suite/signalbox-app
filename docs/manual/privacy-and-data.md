@@ -2,7 +2,7 @@
 
 > What Signalbox keeps on your machine, what it sends and to whom, where tokens are stored, and how to remove it all.
 
-Section: More · Updated: 2026-11-23
+Section: More · Updated: 2026-12-01
 
 Signalbox is a desktop app. It has no Signalbox account and no Signalbox server for your work. This page lists what it keeps, what leaves your machine, and where it goes.
 
@@ -36,7 +36,7 @@ Coding agents (Claude Code, Codex, Gemini CLI, opencode) run on your machine wit
 Signalbox gives agents two things:
 
 - The prompt you or Signalbox type into the session, such as a crew briefing or review comments from **Fix review comments**.
-- For **Write…**, the daily log and release notes: a writing agent run on your machine over the ticket, its branch diff, commits and the tail of its sessions. That material goes to the writing agent's provider. The text comes back to you to edit; nothing is posted until you choose to.
+- For **Write…**, the daily log and release notes: a writing agent run on your machine over the ticket, its branch diff, commits and the tail of its sessions. That material goes to the writing agent's provider. When the ticket's own session writes, a copy of that session's whole conversation goes to its agent's provider too, as it does whenever you continue the session. The text comes back to you to edit; nothing is posted until you choose to.
 
 Signalbox never adds permission-skipping flags to an agent.
 

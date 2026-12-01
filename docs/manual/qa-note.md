@@ -2,7 +2,7 @@
 
 > Have the agent write a plain-language QA note for testers, then post it on the linked issue as a comment or into its description.
 
-Section: Writing · Updated: 2026-11-23
+Section: Writing · Updated: 2026-12-01
 
 A QA note tells testers and non-technical people what changed and how to test it, in plain words. Signalbox posts it on the ticket's linked tracker issue, as a comment or in the issue's description.
 
@@ -12,7 +12,7 @@ The ticket needs a linked issue first. See [Importing from a tracker](import-fro
 
 1. Open the ticket.
 2. Click **Write…** and pick **QA note for the board**.
-3. Wait while it writes. Click **Cancel** to stop.
+3. Wait while it writes. Click **Cancel** to stop. At the top, **Written by** shows whether this ticket's session or a fresh session writes it (see below).
 4. Read it and edit it. **Preview** shows how it will look.
 5. Under **Post as**, pick **Comment** or **Description**.
 6. For **Description**, pick **Add below** or **Replace**.
@@ -33,7 +33,20 @@ The agent is told to write for testers, not developers: no code, file or branch 
 - **Also check:** edge cases, permissions and other screens the change could affect.
 - **Before testing:** settings, data or roles needed. Left out when there's nothing.
 
-Read it before you post. The agent only knows what's in the diff, commits and sessions.
+The same rules apply whoever writes it.
+
+Read it before you post. A fresh session only knows what's in the diff, commits and session excerpts.
+
+## Written by this ticket's session
+
+The session that did the work usually writes a better QA note. It knows why things changed, what was tried and which edge cases came up, so **Also check** has more in it.
+
+- **This ticket's session** is picked by default when the ticket has a Claude Code or Codex session that can write. If there are several, pick one in the list next to it.
+- **Fresh session** writes it the way Write… always did.
+- Your session isn't changed. A copy of it writes the note and is thrown away.
+- If it fails, for example because the session is too long, click **Try with a fresh session**.
+
+Signalbox remembers the choice for QA notes. See [Written by](write.md#written-by-this-ticket-s-session-or-a-fresh-one) for which sessions can write and what it costs.
 
 ## Comment or description
 

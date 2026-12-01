@@ -2,7 +2,7 @@
 
 > Open a pull request on Bitbucket or GitHub from a ticket's branch, with the title and description filled from your commits or written by the agent.
 
-Section: Trackers & code hosts · Updated: 2026-11-23
+Section: Trackers & code hosts · Updated: 2026-12-01
 
 Open a pull request for one of the ticket's branches without leaving Signalbox. You see and can edit everything first. Nothing is sent until you click **Create PR**.
 
@@ -32,7 +32,9 @@ The title and description stop following the commits once you type in them.
 
 ### Write with the agent
 
-Click **Write with the agent** to have the writing agent fill the title and description from the diff, commits and sessions. If there's already text, click again on **Replace what's here?** to confirm. You can click **Cancel** while it writes. See [Write…](write.md) for who writes.
+Click **Write with the agent** to have the writing agent fill the title and description from the diff, commits and sessions. If there's already text, click again on **Replace what's here?** to confirm. You can click **Cancel** while it writes.
+
+Next to the button, Signalbox says who writes: **by this ticket's session** or **by a fresh session**. It follows the **Written by** choice you last made for the PR description in Write…. If writing from the session fails, click **Try with a fresh session** next to the error. See [Written by](write.md#written-by-this-ticket-s-session-or-a-fresh-one).
 
 ## Push first
 

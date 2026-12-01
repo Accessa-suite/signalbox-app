@@ -2,7 +2,7 @@
 
 > Have the agent write a short summary of a ticket's work, what changed and why, and save it to the ticket's notes.
 
-Section: Writing · Updated: 2026-11-23
+Section: Writing · Updated: 2026-12-01
 
 A summary says what changed on a ticket and why, in a few sentences and a short list. It's meant for the ticket's notes, so you remember where the work stands.
 
@@ -21,6 +21,8 @@ The editor closes and a message confirms, for example "Added the summary to DUKA
 ## What goes in
 
 The agent reads the ticket, each linked branch's diff against its repo's prod branch, the commit messages, and the latest prompts and replies from the ticket's sessions. Long material is cut to fit, and the editor tells you what was cut.
+
+By default the ticket's own session writes it, when it can, so it also knows why things changed and what was tried. Pick **Fresh session** under **Written by** to have a new agent run write it instead. See [Written by](write.md#written-by-this-ticket-s-session-or-a-fresh-one).
 
 It's asked for one or two sentences on the outcome, then a short list of the notable changes, plus anything left unfinished or risky. Under 200 words, in Markdown.
 
