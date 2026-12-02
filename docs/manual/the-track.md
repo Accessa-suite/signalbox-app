@@ -1,8 +1,8 @@
 # The track
 
-> How Signalbox shows where work is, from local to prod: stages, lamps, the Loose ends board, Sidings, and the uncommitted, unpushed and cold flags.
+> How Signalbox shows where work is, from local to prod: stages, lamps, the Loose ends board, Not in prod, Sidings, and the uncommitted, unpushed and cold flags.
 
-Section: Tickets & branches · Updated: 2026-11-23
+Section: Tickets & branches · Updated: 2026-12-02
 
 The track is the row of lamps next to every ticket and branch. It shows how far the work has got on its way to production, read from git. This page explains the lamps and the board built from them.
 
@@ -53,6 +53,30 @@ Backlog tickets without a branch and closed tickets that shipped don't appear. W
 **Release notes** under the count has one button per stage step, such as `develop → staging`. See [Release notes](release-notes.md).
 
 The project picked in the rail narrows everything on the board to that project.
+
+## Not in prod
+
+**Not in prod** lists every ticket with work that hasn't reached production yet, so nothing gets forgotten halfway down the line. Its count in the rail is the number of tickets on the page, and the project picked in the rail narrows both.
+
+![Not in prod, with tickets in staging, in develop, pushed and local only](images/not-in-prod.png)
+
+A ticket is on the page when at least one of its branches isn't in prod. The tickets are grouped by how far they got, furthest first:
+
+| Group | What's in it |
+|---|---|
+| **In** `staging`, **In** `develop`, … | Merged to a stage before prod. One group per stage, the one nearest prod first. |
+| **Pushed** | On the remote, not merged into any stage yet. |
+| **Local only** | Only on your machine. |
+
+Groups with nothing in them don't appear.
+
+- **Several branches.** A ticket with more than one branch, for example a backend and a frontend, is listed once, in the group of its least advanced branch. When its repos are at different places, a second line shows where each one is, such as `duka-web pushed · duka-api develop`.
+- **Closed tickets** are listed too, with a **closed** flag. A ticket closed before its work shipped is exactly what this page is for.
+- **Left out:** tickets with no branch, branches that can't be found any more, and branches you chose to stop tracking.
+
+Each row shows the ticket key, title and project, the branch, a stage flag in the track's colours, how long ago the branch's last commit was, and the track. Click a row to open the ticket.
+
+The page uses the same git reads as the rest of the board, so it updates when the board does and after every fetch.
 
 ## Sidings
 

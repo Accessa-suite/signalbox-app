@@ -13,7 +13,7 @@
 ## Tickets & branches
 
 - [Tickets](tickets.md): What a ticket holds, its four statuses, notes, the agent per ticket, the Tickets list and Drafts, and how to delete a ticket.
-- [The track](the-track.md): How Signalbox shows where work is, from local to prod: stages, lamps, the Loose ends board, Sidings, and the uncommitted, unpushed and cold flags.
+- [The track](the-track.md): How Signalbox shows where work is, from local to prod: stages, lamps, the Loose ends board, Not in prod, Sidings, and the uncommitted, unpushed and cold flags.
 - [Branches & worktrees](branches-and-worktrees.md): Create and link a ticket's branches, work in git worktrees, move a branch into a worktree and promote it back, and set the branch name pattern.
 - [Importing from a tracker](import-from-a-tracker.md): Start a ticket from a Jira, Kanboard, Notion or Board API issue, link an existing ticket to an issue, or create an issue from a ticket or draft.
 

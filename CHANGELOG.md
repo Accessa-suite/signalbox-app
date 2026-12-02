@@ -2,6 +2,13 @@
 
 Every Signalbox release, newest first. Also on [the website](https://signalbox.accessa.co.ke/changelog/). Installed copies update themselves.
 
+## 0.2.7 (2026-12-02)
+
+- New Not in prod list in the rail: every ticket whose work hasn't reached prod yet, grouped as in staging, in develop, pushed or only on this computer. Closed tickets that never shipped are included.
+- Projects in the rail are now one row each, with a colour dot and the number of active tickets, so long names and many projects fit.
+
+Downloads: [macOS .dmg](https://signalbox.accessa.co.ke/updates/0.2.7/Signalbox_0.2.7_universal.dmg) · [Linux AppImage](https://signalbox.accessa.co.ke/updates/0.2.7/Signalbox_0.2.7_amd64.AppImage) · [Linux .deb](https://signalbox.accessa.co.ke/updates/0.2.7/Signalbox_0.2.7_amd64.deb)
+
 ## 0.2.6 (2026-12-01)
 
 - The QA note, summary and PR description can now be written by the ticket's own session, which knows why things changed. A copy of the session does the writing, so your session isn't changed. Works with Claude Code and Codex.

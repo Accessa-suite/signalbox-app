@@ -2,7 +2,7 @@
 
 > What you see the first time you open Signalbox, how the window is laid out, and the three things to set up before your first ticket.
 
-Section: Getting started · Updated: 2026-11-23
+Section: Getting started · Updated: 2026-12-02
 
 The first time you open Signalbox it has no projects, so it shows a welcome screen. This page walks you from there to a board you can work from, and explains the parts of the window.
 
@@ -30,7 +30,7 @@ Everything else is optional and can wait: trackers, code hosts, phone alerts, wo
 ### The rail (left)
 
 - **Views**, each with a count. **Drafts:** tasks jotted down that aren't tickets yet. **Loose ends:** work that isn't in production yet; this is the board you start on. **Tickets:** every ticket, filtered by status. **Sidings:** agent sessions that aren't attached to a ticket.
-- **Project.** **All**, or one project. The views, counts and checkouts follow this choice.
+- **Project.** One row per project, with a colour dot and its number of active tickets, and **All** at the top with the total. Click a row to show only that project; the views, counts and checkouts follow this choice. A long name is cut short; hover the row to see it in full.
 - **Running.** One row per open session or crew, with a lamp: working, needs you, done or idle. Click a row to go to its tab.
 - **Checkouts.** Every checkout and worktree of the projects in view, with its branch and the number of uncommitted files. Click one for the checkout menu: start a session there, create a ticket and branch, run dev servers, open Changes & files, or a plain shell.
 - **Time & cost**, **Daily log** and **Projects & settings** at the bottom.
